@@ -38,6 +38,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0058-length-of-last-word](https://github.com/shreya-807/LeetCode-/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/shreya-807/LeetCode-/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/shreya-807/LeetCode-/tree/master/0242-valid-anagram) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/shreya-807/LeetCode-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/shreya-807/LeetCode-/tree/master/0409-longest-palindrome) |
 | [0504-base-7](https://github.com/shreya-807/LeetCode-/tree/master/0504-base-7) |
 | [0771-jewels-and-stones](https://github.com/shreya-807/LeetCode-/tree/master/0771-jewels-and-stones) |
@@ -164,6 +165,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0062-unique-paths](https://github.com/shreya-807/LeetCode-/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/shreya-807/LeetCode-/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/shreya-807/LeetCode-/tree/master/0258-add-digits) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/shreya-807/LeetCode-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0504-base-7](https://github.com/shreya-807/LeetCode-/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/shreya-807/LeetCode-/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/shreya-807/LeetCode-/tree/master/0836-rectangle-overlap) |
@@ -241,6 +243,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/shreya-807/LeetCode-/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/shreya-807/LeetCode-/tree/master/0338-counting-bits) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/shreya-807/LeetCode-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0476-number-complement](https://github.com/shreya-807/LeetCode-/tree/master/0476-number-complement) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/shreya-807/LeetCode-/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shreya-807/LeetCode-/tree/master/3566-partition-array-into-two-equal-product-subsets) |
