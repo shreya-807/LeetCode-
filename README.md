@@ -121,6 +121,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [2778-sum-of-squares-of-special-elements](https://github.com/shreya-807/LeetCode-/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/shreya-807/LeetCode-/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/shreya-807/LeetCode-/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+| [2974-minimum-number-game](https://github.com/shreya-807/LeetCode-/tree/master/2974-minimum-number-game) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shreya-807/LeetCode-/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/shreya-807/LeetCode-/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/shreya-807/LeetCode-/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
@@ -143,12 +144,14 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shreya-807/LeetCode-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/shreya-807/LeetCode-/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/shreya-807/LeetCode-/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [2974-minimum-number-game](https://github.com/shreya-807/LeetCode-/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/shreya-807/LeetCode-/tree/master/3731-find-missing-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [1046-last-stone-weight](https://github.com/shreya-807/LeetCode-/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shreya-807/LeetCode-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2974-minimum-number-game](https://github.com/shreya-807/LeetCode-/tree/master/2974-minimum-number-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -262,6 +265,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [1929-concatenation-of-array](https://github.com/shreya-807/LeetCode-/tree/master/1929-concatenation-of-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/shreya-807/LeetCode-/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2390-removing-stars-from-a-string](https://github.com/shreya-807/LeetCode-/tree/master/2390-removing-stars-from-a-string) |
+| [2974-minimum-number-game](https://github.com/shreya-807/LeetCode-/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/shreya-807/LeetCode-/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/shreya-807/LeetCode-/tree/master/3498-reverse-degree-of-a-string) |
 ## Enumeration
