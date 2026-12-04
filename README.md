@@ -65,6 +65,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shreya-807/LeetCode-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/shreya-807/LeetCode-/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3498-reverse-degree-of-a-string](https://github.com/shreya-807/LeetCode-/tree/master/3498-reverse-degree-of-a-string) |
+| [3707-equal-score-substrings](https://github.com/shreya-807/LeetCode-/tree/master/3707-equal-score-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shreya-807/LeetCode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -384,6 +385,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | ------- |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/shreya-807/LeetCode-/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/shreya-807/LeetCode-/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3707-equal-score-substrings](https://github.com/shreya-807/LeetCode-/tree/master/3707-equal-score-substrings) |
 ## Combinatorics
 |  |
 | ------- |
