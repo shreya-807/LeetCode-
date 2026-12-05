@@ -65,6 +65,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shreya-807/LeetCode-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/shreya-807/LeetCode-/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3498-reverse-degree-of-a-string](https://github.com/shreya-807/LeetCode-/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shreya-807/LeetCode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3707-equal-score-substrings](https://github.com/shreya-807/LeetCode-/tree/master/3707-equal-score-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shreya-807/LeetCode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -76,6 +77,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shreya-807/LeetCode-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shreya-807/LeetCode-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/shreya-807/LeetCode-/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shreya-807/LeetCode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
 | ------- |
@@ -273,6 +275,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [2974-minimum-number-game](https://github.com/shreya-807/LeetCode-/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/shreya-807/LeetCode-/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/shreya-807/LeetCode-/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shreya-807/LeetCode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
 |  |
 | ------- |
