@@ -183,6 +183,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0405-convert-a-number-to-hexadecimal](https://github.com/shreya-807/LeetCode-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0504-base-7](https://github.com/shreya-807/LeetCode-/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/shreya-807/LeetCode-/tree/master/0509-fibonacci-number) |
+| [0728-self-dividing-numbers](https://github.com/shreya-807/LeetCode-/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/shreya-807/LeetCode-/tree/master/0836-rectangle-overlap) |
 | [1137-n-th-tribonacci-number](https://github.com/shreya-807/LeetCode-/tree/master/1137-n-th-tribonacci-number) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/shreya-807/LeetCode-/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
