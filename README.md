@@ -184,6 +184,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0504-base-7](https://github.com/shreya-807/LeetCode-/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/shreya-807/LeetCode-/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/shreya-807/LeetCode-/tree/master/0728-self-dividing-numbers) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/shreya-807/LeetCode-/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0836-rectangle-overlap](https://github.com/shreya-807/LeetCode-/tree/master/0836-rectangle-overlap) |
 | [1137-n-th-tribonacci-number](https://github.com/shreya-807/LeetCode-/tree/master/1137-n-th-tribonacci-number) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/shreya-807/LeetCode-/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
@@ -265,6 +266,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0338-counting-bits](https://github.com/shreya-807/LeetCode-/tree/master/0338-counting-bits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/shreya-807/LeetCode-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0476-number-complement](https://github.com/shreya-807/LeetCode-/tree/master/0476-number-complement) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/shreya-807/LeetCode-/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/shreya-807/LeetCode-/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shreya-807/LeetCode-/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Simulation
@@ -376,6 +378,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 ## Primality Test
 |  |
 | ------- |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/shreya-807/LeetCode-/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [2523-closest-prime-numbers-in-range](https://github.com/shreya-807/LeetCode-/tree/master/2523-closest-prime-numbers-in-range) |
 ## Sieve Theory
 |  |
