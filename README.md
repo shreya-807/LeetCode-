@@ -410,10 +410,19 @@ This repo is designed to help learners, interview-prep candidates, and developer
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/shreya-807/LeetCode-/tree/master/0841-keys-and-rooms) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/shreya-807/LeetCode-/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1615-maximal-network-rank](https://github.com/shreya-807/LeetCode-/tree/master/1615-maximal-network-rank) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/shreya-807/LeetCode-/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+## Depth-First Search
+|  |
+| ------- |
+| [0841-keys-and-rooms](https://github.com/shreya-807/LeetCode-/tree/master/0841-keys-and-rooms) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0841-keys-and-rooms](https://github.com/shreya-807/LeetCode-/tree/master/0841-keys-and-rooms) |
 <!---LeetCode Topics End-->
