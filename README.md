@@ -404,4 +404,8 @@ This repo is designed to help learners, interview-prep candidates, and developer
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/shreya-807/LeetCode-/tree/master/0062-unique-paths) |
+## Graph Theory
+|  |
+| ------- |
+| [1615-maximal-network-rank](https://github.com/shreya-807/LeetCode-/tree/master/1615-maximal-network-rank) |
 <!---LeetCode Topics End-->
