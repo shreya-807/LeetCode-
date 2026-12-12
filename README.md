@@ -50,6 +50,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shreya-807/LeetCode-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/shreya-807/LeetCode-/tree/master/1374-generate-a-string-with-characters-that-have-odd-counts) |
 | [1408-string-matching-in-an-array](https://github.com/shreya-807/LeetCode-/tree/master/1408-string-matching-in-an-array) |
+| [1436-destination-city](https://github.com/shreya-807/LeetCode-/tree/master/1436-destination-city) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/shreya-807/LeetCode-/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1556-thousand-separator](https://github.com/shreya-807/LeetCode-/tree/master/1556-thousand-separator) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shreya-807/LeetCode-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -113,6 +114,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [1389-create-target-array-in-the-given-order](https://github.com/shreya-807/LeetCode-/tree/master/1389-create-target-array-in-the-given-order) |
 | [1408-string-matching-in-an-array](https://github.com/shreya-807/LeetCode-/tree/master/1408-string-matching-in-an-array) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/shreya-807/LeetCode-/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [1436-destination-city](https://github.com/shreya-807/LeetCode-/tree/master/1436-destination-city) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shreya-807/LeetCode-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/shreya-807/LeetCode-/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1539-kth-missing-positive-number](https://github.com/shreya-807/LeetCode-/tree/master/1539-kth-missing-positive-number) |
@@ -171,6 +173,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0496-next-greater-element-i](https://github.com/shreya-807/LeetCode-/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/shreya-807/LeetCode-/tree/master/0771-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/shreya-807/LeetCode-/tree/master/0791-custom-sort-string) |
+| [1436-destination-city](https://github.com/shreya-807/LeetCode-/tree/master/1436-destination-city) |
 | [1796-second-largest-digit-in-a-string](https://github.com/shreya-807/LeetCode-/tree/master/1796-second-largest-digit-in-a-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shreya-807/LeetCode-/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/shreya-807/LeetCode-/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
