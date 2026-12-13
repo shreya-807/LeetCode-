@@ -59,6 +59,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [1796-second-largest-digit-in-a-string](https://github.com/shreya-807/LeetCode-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/shreya-807/LeetCode-/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1816-truncate-sentence](https://github.com/shreya-807/LeetCode-/tree/master/1816-truncate-sentence) |
+| [1844-replace-all-digits-with-characters](https://github.com/shreya-807/LeetCode-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shreya-807/LeetCode-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/shreya-807/LeetCode-/tree/master/2000-reverse-prefix-of-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shreya-807/LeetCode-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
