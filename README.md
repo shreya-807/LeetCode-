@@ -67,6 +67,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [2185-counting-words-with-a-given-prefix](https://github.com/shreya-807/LeetCode-/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/shreya-807/LeetCode-/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2390-removing-stars-from-a-string](https://github.com/shreya-807/LeetCode-/tree/master/2390-removing-stars-from-a-string) |
+| [2490-circular-sentence](https://github.com/shreya-807/LeetCode-/tree/master/2490-circular-sentence) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/shreya-807/LeetCode-/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shreya-807/LeetCode-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/shreya-807/LeetCode-/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
