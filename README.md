@@ -108,6 +108,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0806-number-of-lines-to-write-string](https://github.com/shreya-807/LeetCode-/tree/master/0806-number-of-lines-to-write-string) |
 | [0931-minimum-falling-path-sum](https://github.com/shreya-807/LeetCode-/tree/master/0931-minimum-falling-path-sum) |
 | [0944-delete-columns-to-make-sorted](https://github.com/shreya-807/LeetCode-/tree/master/0944-delete-columns-to-make-sorted) |
+| [0997-find-the-town-judge](https://github.com/shreya-807/LeetCode-/tree/master/0997-find-the-town-judge) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/shreya-807/LeetCode-/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1043-partition-array-for-maximum-sum](https://github.com/shreya-807/LeetCode-/tree/master/1043-partition-array-for-maximum-sum) |
 | [1046-last-stone-weight](https://github.com/shreya-807/LeetCode-/tree/master/1046-last-stone-weight) |
@@ -176,6 +177,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0496-next-greater-element-i](https://github.com/shreya-807/LeetCode-/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/shreya-807/LeetCode-/tree/master/0771-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/shreya-807/LeetCode-/tree/master/0791-custom-sort-string) |
+| [0997-find-the-town-judge](https://github.com/shreya-807/LeetCode-/tree/master/0997-find-the-town-judge) |
 | [1436-destination-city](https://github.com/shreya-807/LeetCode-/tree/master/1436-destination-city) |
 | [1796-second-largest-digit-in-a-string](https://github.com/shreya-807/LeetCode-/tree/master/1796-second-largest-digit-in-a-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shreya-807/LeetCode-/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -415,6 +417,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/shreya-807/LeetCode-/tree/master/0841-keys-and-rooms) |
+| [0997-find-the-town-judge](https://github.com/shreya-807/LeetCode-/tree/master/0997-find-the-town-judge) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/shreya-807/LeetCode-/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1615-maximal-network-rank](https://github.com/shreya-807/LeetCode-/tree/master/1615-maximal-network-rank) |
 | [1791-find-center-of-star-graph](https://github.com/shreya-807/LeetCode-/tree/master/1791-find-center-of-star-graph) |
