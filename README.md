@@ -141,6 +141,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/shreya-807/LeetCode-/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/shreya-807/LeetCode-/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/shreya-807/LeetCode-/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3546-equal-sum-grid-partition-i](https://github.com/shreya-807/LeetCode-/tree/master/3546-equal-sum-grid-partition-i) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shreya-807/LeetCode-/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3697-compute-decimal-representation](https://github.com/shreya-807/LeetCode-/tree/master/3697-compute-decimal-representation) |
 | [3731-find-missing-elements](https://github.com/shreya-807/LeetCode-/tree/master/3731-find-missing-elements) |
@@ -253,6 +254,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0931-minimum-falling-path-sum](https://github.com/shreya-807/LeetCode-/tree/master/0931-minimum-falling-path-sum) |
 | [1260-shift-2d-grid](https://github.com/shreya-807/LeetCode-/tree/master/1260-shift-2d-grid) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/shreya-807/LeetCode-/tree/master/2022-convert-1d-array-into-2d-array) |
+| [3546-equal-sum-grid-partition-i](https://github.com/shreya-807/LeetCode-/tree/master/3546-equal-sum-grid-partition-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -299,6 +301,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/shreya-807/LeetCode-/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/shreya-807/LeetCode-/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3546-equal-sum-grid-partition-i](https://github.com/shreya-807/LeetCode-/tree/master/3546-equal-sum-grid-partition-i) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shreya-807/LeetCode-/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3833-count-dominant-indices](https://github.com/shreya-807/LeetCode-/tree/master/3833-count-dominant-indices) |
 ## Number Theory
@@ -408,6 +411,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | ------- |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/shreya-807/LeetCode-/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/shreya-807/LeetCode-/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3546-equal-sum-grid-partition-i](https://github.com/shreya-807/LeetCode-/tree/master/3546-equal-sum-grid-partition-i) |
 | [3707-equal-score-substrings](https://github.com/shreya-807/LeetCode-/tree/master/3707-equal-score-substrings) |
 ## Combinatorics
 |  |
