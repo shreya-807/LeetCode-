@@ -96,6 +96,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0198-house-robber](https://github.com/shreya-807/LeetCode-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/shreya-807/LeetCode-/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/shreya-807/LeetCode-/tree/master/0217-contains-duplicate) |
+| [0221-maximal-square](https://github.com/shreya-807/LeetCode-/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shreya-807/LeetCode-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/shreya-807/LeetCode-/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/shreya-807/LeetCode-/tree/master/0300-longest-increasing-subsequence) |
@@ -250,6 +251,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0063-unique-paths-ii](https://github.com/shreya-807/LeetCode-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shreya-807/LeetCode-/tree/master/0064-minimum-path-sum) |
 | [0174-dungeon-game](https://github.com/shreya-807/LeetCode-/tree/master/0174-dungeon-game) |
+| [0221-maximal-square](https://github.com/shreya-807/LeetCode-/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shreya-807/LeetCode-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0766-toeplitz-matrix](https://github.com/shreya-807/LeetCode-/tree/master/0766-toeplitz-matrix) |
 | [0931-minimum-falling-path-sum](https://github.com/shreya-807/LeetCode-/tree/master/0931-minimum-falling-path-sum) |
@@ -340,6 +342,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0174-dungeon-game](https://github.com/shreya-807/LeetCode-/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/shreya-807/LeetCode-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/shreya-807/LeetCode-/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/shreya-807/LeetCode-/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/shreya-807/LeetCode-/tree/master/0300-longest-increasing-subsequence) |
 | [0338-counting-bits](https://github.com/shreya-807/LeetCode-/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/shreya-807/LeetCode-/tree/master/0416-partition-equal-subset-sum) |
