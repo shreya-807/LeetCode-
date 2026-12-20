@@ -12,9 +12,9 @@ class Solution {
                 if (min > nums[j]) {
                     min = nums[j];
                 }
- sum += (long) max - min;
+                sum += (long) max - min;
             }
-           
+
         }
         return sum;
     }
