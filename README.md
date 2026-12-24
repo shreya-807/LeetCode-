@@ -93,6 +93,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0054-spiral-matrix](https://github.com/shreya-807/LeetCode-/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/shreya-807/LeetCode-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shreya-807/LeetCode-/tree/master/0064-minimum-path-sum) |
+| [0120-triangle](https://github.com/shreya-807/LeetCode-/tree/master/0120-triangle) |
 | [0174-dungeon-game](https://github.com/shreya-807/LeetCode-/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/shreya-807/LeetCode-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/shreya-807/LeetCode-/tree/master/0213-house-robber-ii) |
@@ -342,6 +343,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [0063-unique-paths-ii](https://github.com/shreya-807/LeetCode-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shreya-807/LeetCode-/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/shreya-807/LeetCode-/tree/master/0070-climbing-stairs) |
+| [0120-triangle](https://github.com/shreya-807/LeetCode-/tree/master/0120-triangle) |
 | [0174-dungeon-game](https://github.com/shreya-807/LeetCode-/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/shreya-807/LeetCode-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/shreya-807/LeetCode-/tree/master/0213-house-robber-ii) |
