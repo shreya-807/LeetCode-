@@ -151,6 +151,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [3697-compute-decimal-representation](https://github.com/shreya-807/LeetCode-/tree/master/3697-compute-decimal-representation) |
 | [3731-find-missing-elements](https://github.com/shreya-807/LeetCode-/tree/master/3731-find-missing-elements) |
 | [3833-count-dominant-indices](https://github.com/shreya-807/LeetCode-/tree/master/3833-count-dominant-indices) |
+| [3842-toggle-light-bulbs](https://github.com/shreya-807/LeetCode-/tree/master/3842-toggle-light-bulbs) |
 | [3861-minimum-capacity-box](https://github.com/shreya-807/LeetCode-/tree/master/3861-minimum-capacity-box) |
 | [3875-construct-uniform-parity-array-i](https://github.com/shreya-807/LeetCode-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3899-angles-of-a-triangle](https://github.com/shreya-807/LeetCode-/tree/master/3899-angles-of-a-triangle) |
@@ -168,6 +169,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/shreya-807/LeetCode-/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2974-minimum-number-game](https://github.com/shreya-807/LeetCode-/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/shreya-807/LeetCode-/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/shreya-807/LeetCode-/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -189,6 +191,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [3005-count-elements-with-maximum-frequency](https://github.com/shreya-807/LeetCode-/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/shreya-807/LeetCode-/tree/master/3375-minimum-operations-to-make-array-values-equal-to-k) |
 | [3731-find-missing-elements](https://github.com/shreya-807/LeetCode-/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/shreya-807/LeetCode-/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -303,6 +306,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [3360-stone-removal-game](https://github.com/shreya-807/LeetCode-/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/shreya-807/LeetCode-/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shreya-807/LeetCode-/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/shreya-807/LeetCode-/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
