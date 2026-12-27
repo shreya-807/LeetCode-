@@ -75,6 +75,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shreya-807/LeetCode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3707-equal-score-substrings](https://github.com/shreya-807/LeetCode-/tree/master/3707-equal-score-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shreya-807/LeetCode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/shreya-807/LeetCode-/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -220,6 +221,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [3697-compute-decimal-representation](https://github.com/shreya-807/LeetCode-/tree/master/3697-compute-decimal-representation) |
 | [3870-count-commas-in-range](https://github.com/shreya-807/LeetCode-/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/shreya-807/LeetCode-/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/shreya-807/LeetCode-/tree/master/3894-traffic-signal-color) |
 | [3899-angles-of-a-triangle](https://github.com/shreya-807/LeetCode-/tree/master/3899-angles-of-a-triangle) |
 ## Recursion
 |  |
@@ -307,6 +309,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 | [3498-reverse-degree-of-a-string](https://github.com/shreya-807/LeetCode-/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shreya-807/LeetCode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/shreya-807/LeetCode-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/shreya-807/LeetCode-/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
