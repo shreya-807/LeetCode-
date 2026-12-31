@@ -42,25 +42,15 @@ class Solution {
         // }
         // return 0;
 
-int u= edges[0][0];
-int v= edges[0][1];
- int uu= edges[1][0];
- int vv=edges[1][1];
+        // int u= edges[0][0];
+        // int v= edges[0][1];
+        //  int uu= edges[1][0];
+        //  int vv=edges[1][1];
 
- if(u==uu ||u==vv) return u;
- else return v;
-
-
-
-
-
-
-
-
-
-
-
-
+        if (edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1])
+            return edges[0][0];
+        else
+            return edges[0][1];
 
     }
 }
