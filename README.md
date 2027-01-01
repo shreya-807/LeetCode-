@@ -244,6 +244,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/shreya-807/LeetCode-/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/shreya-807/LeetCode-/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/shreya-807/LeetCode-/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/shreya-807/LeetCode-/tree/master/0300-longest-increasing-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shreya-807/LeetCode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -455,4 +456,8 @@ This repo is designed to help learners, interview-prep candidates, and developer
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/shreya-807/LeetCode-/tree/master/0841-keys-and-rooms) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shreya-807/LeetCode-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
