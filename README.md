@@ -91,6 +91,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/shreya-807/LeetCode-/tree/master/0031-next-permutation) |
 | [0054-spiral-matrix](https://github.com/shreya-807/LeetCode-/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/shreya-807/LeetCode-/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shreya-807/LeetCode-/tree/master/0064-minimum-path-sum) |
@@ -271,6 +272,7 @@ This repo is designed to help learners, interview-prep candidates, and developer
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/shreya-807/LeetCode-/tree/master/0031-next-permutation) |
 | [0086-partition-list](https://github.com/shreya-807/LeetCode-/tree/master/0086-partition-list) |
 | [0151-reverse-words-in-a-string](https://github.com/shreya-807/LeetCode-/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/shreya-807/LeetCode-/tree/master/0287-find-the-duplicate-number) |
